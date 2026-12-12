@@ -36,7 +36,7 @@ A Spring Boot REST API application that allows users to create digital time caps
  ⚙️ How to Run
 1. Clone this repository.
 2. Open the project in Spring Tool Suite or Eclipse.
-3. Configure your MySQL database in `application.properties`.
+3. Configure your MySQL database in "application.properties".
 4. Run the main Spring Boot application.
 5. Test the REST APIs using Postman.
 
